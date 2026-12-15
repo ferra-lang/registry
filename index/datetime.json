@@ -5,8 +5,8 @@
     {
       "version": "0.1.0",
       "git": "https://github.com/ferra-lang/datetime.git",
-      "tag": "v0.1.0",
-      "checksum": "0bcf429d715ce086"
+      "tag": "main",
+      "checksum": "07cbc5e0532b240e"
     }
   ]
 }

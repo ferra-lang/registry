@@ -1,0 +1,12 @@
+{
+  "name": "orm",
+  "description": "ORM over pg: table mapping, bound-parameter query builder, migrations.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/orm.git",
+      "tag": "main",
+      "checksum": "e51e4fab202ecd8e"
+    }
+  ]
+}

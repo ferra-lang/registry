@@ -5,8 +5,8 @@
     {
       "version": "0.1.0",
       "git": "https://github.com/ferra-lang/smtp.git",
-      "tag": "v0.1.0",
-      "checksum": "a0fd6515c631c83a"
+      "tag": "main",
+      "checksum": "9c57ee6e73ac91f9"
     }
   ]
 }

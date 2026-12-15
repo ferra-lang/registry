@@ -5,8 +5,8 @@
     {
       "version": "0.1.0",
       "git": "https://github.com/ferra-lang/text-utils.git",
-      "tag": "v0.1.0",
-      "checksum": "8a879f76e1c2c43d"
+      "tag": "main",
+      "checksum": "51d1a161638a1dc3"
     }
   ]
 }

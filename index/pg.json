@@ -5,8 +5,8 @@
     {
       "version": "0.1.0",
       "git": "https://github.com/ferra-lang/pg.git",
-      "tag": "v0.1.0",
-      "checksum": "8ceeb448d690c740"
+      "tag": "main",
+      "checksum": "78b2582d4b7e7767"
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "name": "view",
+  "description": "Template engine: escaped interpolation, conditionals, loops, layouts.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/view.git",
+      "tag": "main",
+      "checksum": "136a1a0865a0fe30"
+    }
+  ]
+}

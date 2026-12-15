@@ -5,8 +5,8 @@
     {
       "version": "0.1.0",
       "git": "https://github.com/ferra-lang/redis.git",
-      "tag": "v0.1.0",
-      "checksum": "37e18368e31a154d"
+      "tag": "main",
+      "checksum": "fdad4b1117ceb002"
     }
   ]
 }

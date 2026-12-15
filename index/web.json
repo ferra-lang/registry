@@ -1,0 +1,12 @@
+{
+  "name": "web",
+  "description": "HTTP web framework: routing, declarative middleware, JSON helpers.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/web.git",
+      "tag": "main",
+      "checksum": "e55fffcc9cff4683"
+    }
+  ]
+}

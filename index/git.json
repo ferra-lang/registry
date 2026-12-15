@@ -1,0 +1,12 @@
+{
+  "name": "git",
+  "description": "Pure-Ferra git client: init, commit, clone, fetch and push over HTTP.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/git.git",
+      "tag": "main",
+      "checksum": "cf6b9f4f03c54928"
+    }
+  ]
+}

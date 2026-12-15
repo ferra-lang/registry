@@ -1,0 +1,12 @@
+{
+  "name": "redis",
+  "description": "Redis RESP client: command encoding, reply parsing, TCP send.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/redis.git",
+      "tag": "v0.1.0",
+      "checksum": "37e18368e31a154d"
+    }
+  ]
+}

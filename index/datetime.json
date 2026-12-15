@@ -1,0 +1,12 @@
+{
+  "name": "datetime",
+  "description": "Dates, times, durations, and ISO 8601 in pure Ferra.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/datetime.git",
+      "tag": "v0.1.0",
+      "checksum": "0bcf429d715ce086"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "encoding",
+  "description": "Byte encodings: base64 (RFC 4648), hexadecimal, URL percent-encoding (RFC 3986).",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/encoding.git",
+      "tag": "v0.1.0",
+      "checksum": "262effa3e2281c29"
+    }
+  ]
+}

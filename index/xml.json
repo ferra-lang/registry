@@ -1,0 +1,12 @@
+{
+  "name": "xml",
+  "description": "XML well-formed subset: elements, attributes, text, entities.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/xml.git",
+      "tag": "v0.1.0",
+      "checksum": "e17f1cec59208e01"
+    }
+  ]
+}

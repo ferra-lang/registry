@@ -1,0 +1,12 @@
+{
+  "name": "text-utils",
+  "description": "Small text helpers shared by the example CLI tools.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/text-utils.git",
+      "tag": "v0.1.0",
+      "checksum": "8a879f76e1c2c43d"
+    }
+  ]
+}

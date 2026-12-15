@@ -1,0 +1,14 @@
+License placeholder — not yet chosen.
+
+This repository (the Ferra static package index) does not yet carry
+a license grant. The maintainer (Dat) needs to pick one before the
+repository is made public. Suggested options:
+
+- The index data (index/*.json): CC0 1.0 or MIT — index metadata
+  should be freely copyable so anyone can mirror the index.
+- The tooling (tools/, tests/): MIT, matching the Ferra compiler.
+
+Until a license is added, default copyright applies: the contents
+may be viewed and cloned for evaluation, but no reuse rights are
+granted. Packages listed in the index keep their own licenses in
+their own repositories; listing here grants no rights over them.

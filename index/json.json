@@ -1,0 +1,12 @@
+{
+  "name": "json",
+  "description": "JSON parser, accessors, serialiser, and builder (flat-arena document).",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/json.git",
+      "tag": "v0.1.0",
+      "checksum": "6bed3ad3dda9bcc1"
+    }
+  ]
+}

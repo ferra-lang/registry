@@ -1,0 +1,12 @@
+{
+  "name": "http",
+  "description": "Minimal HTTP/1.1 library: request parsing and response writing on std::net.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/http.git",
+      "tag": "v0.1.0",
+      "checksum": "43566c3f21127e87"
+    }
+  ]
+}

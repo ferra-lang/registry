@@ -1,0 +1,12 @@
+{
+  "name": "dns",
+  "description": "Minimal DNS resolver on std::net.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/dns.git",
+      "tag": "v0.1.0",
+      "checksum": "9345204d24fdff9c"
+    }
+  ]
+}

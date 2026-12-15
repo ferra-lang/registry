@@ -1,0 +1,12 @@
+{
+  "name": "gzip",
+  "description": "gzip compression and decompression (RFC 1952 / DEFLATE) in pure Ferra.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "git": "https://github.com/ferra-lang/gzip.git",
+      "tag": "v0.1.0",
+      "checksum": "95a14f4765d4c56e"
+    }
+  ]
+}

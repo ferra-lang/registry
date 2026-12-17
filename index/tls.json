@@ -7,6 +7,18 @@
       "git": "https://github.com/ferra-lang/tls.git",
       "tag": "main",
       "checksum": "4923855ab40d972d"
+    },
+    {
+      "version": "0.1.1",
+      "git": "https://github.com/ferra-lang/tls.git",
+      "tag": "main",
+      "checksum": "9156b1c6606d0bd1"
+    },
+    {
+      "version": "0.1.2",
+      "git": "https://github.com/ferra-lang/tls.git",
+      "tag": "main",
+      "checksum": "c22abf557dee0d8b"
     }
   ]
 }

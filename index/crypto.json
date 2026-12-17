@@ -1,12 +1,18 @@
 {
   "name": "crypto",
-  "description": "Cryptographic primitives in pure Ferra: SHA-2/SHA-3/SHAKE, HMAC/HKDF, AES-GCM, ChaCha20-Poly1305, X25519, P-256/P-384/P-521, RSA, ML-KEM-768, ML-DSA-65.",
+  "description": "Cryptographic primitives in pure Ferra: SHA-2/SHA-3/SHAKE, Blake2b, Argon2id, HMAC/HKDF, AES-GCM, ChaCha20-Poly1305, X25519, P-256/P-384/P-521, RSA, ML-KEM-768, ML-DSA-65.",
   "versions": [
     {
       "version": "0.2.0",
       "git": "https://github.com/ferra-lang/crypto.git",
       "tag": "main",
       "checksum": "d4dbef46eeae215f"
+    },
+    {
+      "version": "0.3.0",
+      "git": "https://github.com/ferra-lang/crypto.git",
+      "tag": "main",
+      "checksum": "e580b75b1423295c"
     }
   ]
 }
